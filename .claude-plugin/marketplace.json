@@ -11,7 +11,7 @@
         "source": "github",
         "repo": "Doggy-Footprint/scored-web-search",
         "ref": "master",
-        "sha": "8d121dcd9b5f6ea2122fe7f4ce4c35700b72f7b3"
+        "sha": "cfe88b64100ad6d69353e5fc90b815140da4b476"
       },
       "description": "Filter and rank web sources with a heuristic score, then let a cheap judge vet SUPPORT sources before the main agent reads them"
     },
