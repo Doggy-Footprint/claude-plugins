@@ -7,6 +7,7 @@ claude plugin marketplace add Doggy-Footprint/claude-plugins
 claude plugin install scored-web-search@doggy-footprint
 claude plugin install learn-to-tell@doggy-footprint
 claude plugin install llm-wiki@doggy-footprint
+claude plugin install dstack@doggy-footprint
 ```
 
 자동 업데이트: `/plugin` → Marketplaces → `doggy-footprint` → Enable auto-update. Claude Code는 각 플러그인 `plugin.json`의 `version`이 바뀌어야 새 버전으로 인식한다.
