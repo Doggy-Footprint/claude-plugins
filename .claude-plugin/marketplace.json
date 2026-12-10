@@ -41,7 +41,7 @@
         "source": "github",
         "repo": "Doggy-Footprint/dstack",
         "ref": "master",
-        "sha": "51578117756c918f409f32d768e1646730251d02"
+        "sha": "0154e3b3bcf40d7377a4eddb95a85d5ebdfc04fc"
       },
       "description": "poteto의 pstack을 Claude Code용으로 고쳐 쓰는 개인 fork: poteto-mode 워크플로, 원칙 skill, 리뷰 패널, 의도 중심으로 쓰고 실행으로 검증하는 instruction 작성(instruct)"
     }
