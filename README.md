@@ -4,7 +4,6 @@
 
 ```bash
 claude plugin marketplace add Doggy-Footprint/claude-plugins
-claude plugin install scored-web-search@doggy-footprint
 claude plugin install learn-to-tell@doggy-footprint
 claude plugin install llm-wiki@doggy-footprint
 claude plugin install dstack@doggy-footprint
